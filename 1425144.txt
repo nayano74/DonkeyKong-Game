@@ -1,0 +1,15 @@
+b92aa92 - nayano, 48 minutes ago : Restore original jumping logic with higher jump tolerance
+0bb4cc0 - nayano, 3 hours ago : Add Throwable interface that bullet and banana implement
+45de21e - nayano, 3 hours ago : Fix logic error in score system and display Donkey health and remaining bullets
+73b9ec3 - nayano, 2 days ago : Implement bullet destruction upon collision with platform
+e54fd4c - nayano, 2 days ago : Implement bullet shooting and its interaction with other sprites
+b21eadd - nayano, 3 days ago : add banana throwables for intelligent monkey with timed behavior
+a860daf - nayano, 3 days ago : Implement NormalMonkey and IntelligentMonkey with platform and route dependent pathfinding
+4cd112e - nayano, 4 days ago : Hammer and Blaster classes implement Collectible interface
+7e7526e - nayano, 4 days ago : added blaster collectible with entitiy handling and support for multiple instances
+8994cb5 - nayano, 5 days ago : Generalised game for multiple levels
+32f78e3 - nayano, 5 days ago : Donkey extends from Abstract Enemy class and fixed barrel jump detection and scoring bug
+774868a - nayano, 5 days ago : Screens extend from Abstract GameScreen class and scoring logic is encapsulated within Score class
+ec8f6af - nayano, 6 days ago : Changed barrels, ladders, and platforms from fixed-size arrays to dynamic ArrayLists
+aa38839 - nayano, 7 days ago : Replaced Donkey Kong source files with updated version
+4a71809 - nayano, 9 days ago : Initial commit of project 2 adopted from project 1
